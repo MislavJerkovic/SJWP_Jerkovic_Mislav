@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .crveni{
+            background-color: firebrick;
+            width: 500px;
+            height: 350px;
+            position: relative;
+        }
+        .bijeli{
+            background-color: white;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            position: absolute;
+            top: 70px;
+            left: 70px;
+        }
+        .crvenik{
+            background-color: firebrick;
+            width: 165px;
+            height: 165px;
+            border-radius: 50%;
+            position: absolute;
+            top: 85px;
+            left: 112px;
+        }
+        .zvijezda{
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            clip-path: polygon(
+                50% 0%,
+                61% 35%,
+                98% 35%,
+                68% 57%,
+                79% 91%,
+                50% 70%,
+                21% 91%,
+                32% 57%,
+                2% 35%,
+                39% 35%
+            );
+            transform: rotate(-15deg);
+            position: absolute;
+            top: 115px;
+            left: 240px;
+        }
+    </style>
+</head>
+<body>
+    <div class="crveni">
+        <div class="bijeli"></div>
+        <div class="crvenik"></div>
+        <div class="zvijezda"></div>
+    </div>
+</body>
+</html>
