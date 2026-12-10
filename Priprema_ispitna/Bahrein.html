@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html{
+            background-color: bisque;
+        }
+        .crvena{
+            width: 500px;
+            height: 350px;
+            background-color: firebrick;
+            position: relative;
+        }
+
+        .trokuti{
+            background-color: white;
+            height: 350px;
+            width: 200px;
+            clip-path: polygon(
+                0px 0px,
+                130px 0px,
+                200px 35px,
+                130px 70px,
+                200px 105px,
+                130px 140px,
+                200px 175px,
+                130px 210px,
+                200px 245px,
+                130px 280px,
+                200px 315px,
+                130px 350px,
+                0px 350px
+            );
+            position: absolute;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="crvena">
+        <div class="trokuti"></div>
+    </div>
+</body>
+</html>
